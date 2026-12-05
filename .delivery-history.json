@@ -868,6 +868,14 @@
     {
       "fingerprint": "3ac79fc646629a73de89c683656b0b95928920ef03de755c2ddc414df2797695",
       "deliveredAt": "2026-12-03T21:31:24.312Z"
+    },
+    {
+      "fingerprint": "cfdef750ec318bb370966ddb11ad33d80e3c4c218a4fb2db64c337252b46d36c",
+      "deliveredAt": "2026-12-05T03:38:02.976Z"
+    },
+    {
+      "fingerprint": "af50cf7588cac57393afb9b6ac67f4f0cce23ab4dc40b9dc856caaf7035bc8c7",
+      "deliveredAt": "2026-12-05T03:38:02.976Z"
     }
   ]
 }
