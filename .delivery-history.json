@@ -2,10 +2,6 @@
   "version": 1,
   "delivered": [
     {
-      "fingerprint": "22a60185cf7ca3bbd1a7f201e8ccd9bca753ff5bb179fe3f989d229bfac8b0f6",
-      "deliveredAt": "2026-06-08T23:35:52.372Z"
-    },
-    {
       "fingerprint": "29763f136cc0f03f2b943cd6ddefbaf3cde406f536d2a4033ed0f1c84c172835",
       "deliveredAt": "2026-06-09T23:42:00.085Z"
     },
@@ -876,6 +872,10 @@
     {
       "fingerprint": "af50cf7588cac57393afb9b6ac67f4f0cce23ab4dc40b9dc856caaf7035bc8c7",
       "deliveredAt": "2026-12-05T03:38:02.976Z"
+    },
+    {
+      "fingerprint": "8bce60b9eed94d6be69b63e60966f660bfda78c4d6ad76651ca012aa48294813",
+      "deliveredAt": "2026-12-06T03:12:07.308Z"
     }
   ]
 }
